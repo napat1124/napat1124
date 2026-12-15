@@ -6,7 +6,7 @@
 
 ผมสนใจสร้างซอฟต์แวร์ที่แก้ปัญหาได้จริง และพัฒนาทักษะอย่างต่อเนื่อง
 
-[Portfolio](https://your-portfolio.example) · [LinkedIn](https://linkedin.com/in/your-profile) · [อีเมล](mailto:your.email@example.com)
+[Portfolio](https://your-portfolio.example) · [LinkedIn](https://linkedin.com/in/your-profile) ·  napat.subl@ku.th
 
 </div>
 
@@ -36,9 +36,9 @@ Python · Framework · Database · Visual the code
 **เครื่องมือ:** `[Tech stack]` · [ดูโปรเจกต์](https://github.com/your-username/project)
 
 ## ติดต่อ
-
-- อีเมล: [your.email@example.com](mailto:your.email@example.com)
-- LinkedIn: [ชื่อโปรไฟล์](https://linkedin.com/in/your-profile)
+ 
+- Email: napat.subl@ku.th
+- Phone: 0924434956
 
 ---
 
